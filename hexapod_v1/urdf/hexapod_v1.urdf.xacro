@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="hexapod_v1">
+
+  <!-- Materials (shared across all assemblies) -->
+  <material name="Steel">
+    <color rgba="0.627 0.627 0.627 1.0"/>
+  </material>
+
+  <!-- Assembly includes -->
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/lb_leg.urdf.xacro"/>
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/lm_leg.urdf.xacro"/>
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/lf_leg.urdf.xacro"/>
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/rf_leg.urdf.xacro"/>
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/rm_leg.urdf.xacro"/>
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/rb_leg.urdf.xacro"/>
+  <xacro:include filename="$(find hexapod_v1_description)/urdf/assemblies/hexapod_v1.urdf.xacro"/>
+
+  <!-- Instantiate assemblies -->
+  <xacro:lb_leg prefix=""/>
+  <xacro:lm_leg prefix=""/>
+  <xacro:lf_leg prefix=""/>
+  <xacro:rf_leg prefix=""/>
+  <xacro:rm_leg prefix=""/>
+  <xacro:rb_leg prefix=""/>
+  <xacro:hexapod_v1 prefix=""/>
+
+  <!-- Mount joints (cross-assembly connections) -->
+  <!-- These define how assemblies connect to each other. -->
+  <!-- When swapping a dummy assembly with a real part, -->
+  <!-- update the include + macro call above, and adjust -->
+  <!-- parent/child link names in the mount joint below. -->
+
+  <joint name="lb_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="lb_coxa_servo"/>
+    <origin xyz="0.178977 -0.048150 0.008956" rpy="1.574582 -0.003541 0.959931"/>
+  </joint>
+
+  <joint name="lm_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="lm_coxa_servo"/>
+    <origin xyz="0.086600 -0.034317 0.008956" rpy="1.574582 -0.003541 0.174533"/>
+  </joint>
+
+  <joint name="lf_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="lf_coxa_servo"/>
+    <origin xyz="0.004302 0.051776 0.008956" rpy="1.574582 -0.003541 -0.610865"/>
+  </joint>
+
+  <joint name="rf_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="rf_coxa_servo"/>
+    <origin xyz="0.063967 0.226290 0.008956" rpy="1.574582 -0.003541 -2.181662"/>
+  </joint>
+
+  <joint name="rm_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="rm_coxa_servo"/>
+    <origin xyz="0.156321 0.212433 0.008956" rpy="1.574582 -0.003541 -2.967060"/>
+  </joint>
+
+  <joint name="rb_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="rb_coxa_servo"/>
+    <origin xyz="0.238597 0.126364 0.008956" rpy="1.574582 -0.003541 2.530727"/>
+  </joint>
+
+  <joint name="Shield_3" type="fixed">
+    <parent link="lb_tibia_link"/>
+    <child link="Shield_3"/>
+    <origin xyz="0.045732 -0.127231 0.022722" rpy="0.092293 -0.258258 1.551117"/>
+  </joint>
+
+  <joint name="Shield_2" type="fixed">
+    <parent link="lm_tibia_link"/>
+    <child link="Shield_2"/>
+    <origin xyz="0.045732 -0.127231 0.022722" rpy="0.092293 -0.258258 1.551117"/>
+  </joint>
+
+  <joint name="Shield_1" type="fixed">
+    <parent link="lf_tibia_link"/>
+    <child link="Shield_1"/>
+    <origin xyz="0.045732 -0.127231 0.022722" rpy="0.092293 -0.258258 1.551117"/>
+  </joint>
+
+  <joint name="Shield_4" type="fixed">
+    <parent link="rf_tibia_link"/>
+    <child link="Shield_4"/>
+    <origin xyz="0.036378 -0.038953 0.018202" rpy="-0.101545 -0.378307 -1.532153"/>
+  </joint>
+
+  <joint name="Shield_5" type="fixed">
+    <parent link="rm_tibia_link"/>
+    <child link="Shield_5"/>
+    <origin xyz="0.036378 -0.038953 0.018202" rpy="-0.101545 -0.378307 -1.532153"/>
+  </joint>
+
+  <joint name="Shield_6" type="fixed">
+    <parent link="rb_tibia_link"/>
+    <child link="Shield_6"/>
+    <origin xyz="0.036378 -0.038953 0.018202" rpy="-0.101545 -0.378307 -1.532153"/>
+  </joint>
+
+</robot>

@@ -1,0 +1,29 @@
+# Generated ros2_control controllers
+# Publishes joint states on: /joint_states
+# Command topics use: /<controller_name>/commands
+/**:
+  controller_manager:
+    ros__parameters:
+      update_rate: 100
+
+      joint_state_broadcaster:
+        type: joint_state_broadcaster/JointStateBroadcaster
+      position_controller:
+        type: forward_command_controller/ForwardCommandController
+      velocity_controller:
+        type: forward_command_controller/ForwardCommandController
+
+  joint_state_broadcaster:
+    ros__parameters: {}
+
+  # Command topic: /position_controller/commands
+  position_controller:
+    ros__parameters:
+      joints: [lb_body_coxa_revolute, lb_coxa_femur_revolute, lb_femur_tibia_revolute, lf_body_coxa_revolute, lf_coxa_femur_revolute, lf_femur_tibia_revolute, lm_body_coxa_revolute, lm_coxa_femur_revolute, lm_femur_tibia_revolute, rb_body_coxa_revolute, rb_coxa_femur_revolute, rb_femur_tibia_revolute, rf_body_coxa_revolute, rf_coxa_femur_revolute, rf_femur_tibia_revolute, rm_body_coxa_revolute, rm_coxa_femur_revolute, rm_femur_tibia_revolute]
+      interface_name: position
+
+  # Command topic: /velocity_controller/commands
+  velocity_controller:
+    ros__parameters:
+      joints: [lb_body_coxa_revolute, lb_coxa_femur_revolute, lb_femur_tibia_revolute, lf_body_coxa_revolute, lf_coxa_femur_revolute, lf_femur_tibia_revolute, lm_body_coxa_revolute, lm_coxa_femur_revolute, lm_femur_tibia_revolute, rb_body_coxa_revolute, rb_coxa_femur_revolute, rb_femur_tibia_revolute, rf_body_coxa_revolute, rf_coxa_femur_revolute, rf_femur_tibia_revolute, rm_body_coxa_revolute, rm_coxa_femur_revolute, rm_femur_tibia_revolute]
+      interface_name: velocity

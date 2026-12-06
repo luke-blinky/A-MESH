@@ -1,0 +1,45 @@
+# Joint configuration for joint_state_publisher_gui
+
+joint_state_publisher:
+  ros__parameters:
+    # Joint names and default positions
+    zeros:
+      lb_body_coxa_revolute: 0.0
+      lb_coxa_femur_revolute: 0.0
+      lb_femur_tibia_revolute: 0.0
+      lf_body_coxa_revolute: 0.0
+      lf_coxa_femur_revolute: 0.0
+      lf_femur_tibia_revolute: 0.0
+      lm_body_coxa_revolute: 0.0
+      lm_coxa_femur_revolute: 0.0
+      lm_femur_tibia_revolute: 0.0
+      rb_body_coxa_revolute: 0.0
+      rb_coxa_femur_revolute: 0.0
+      rb_femur_tibia_revolute: 0.0
+      rf_body_coxa_revolute: 0.0
+      rf_coxa_femur_revolute: 0.0
+      rf_femur_tibia_revolute: 0.0
+      rm_body_coxa_revolute: 0.0
+      rm_coxa_femur_revolute: 0.0
+      rm_femur_tibia_revolute: 0.0
+
+    # Joints to publish
+    source_list:
+      - lb_body_coxa_revolute
+      - lb_coxa_femur_revolute
+      - lb_femur_tibia_revolute
+      - lf_body_coxa_revolute
+      - lf_coxa_femur_revolute
+      - lf_femur_tibia_revolute
+      - lm_body_coxa_revolute
+      - lm_coxa_femur_revolute
+      - lm_femur_tibia_revolute
+      - rb_body_coxa_revolute
+      - rb_coxa_femur_revolute
+      - rb_femur_tibia_revolute
+      - rf_body_coxa_revolute
+      - rf_coxa_femur_revolute
+      - rf_femur_tibia_revolute
+      - rm_body_coxa_revolute
+      - rm_coxa_femur_revolute
+      - rm_femur_tibia_revolute

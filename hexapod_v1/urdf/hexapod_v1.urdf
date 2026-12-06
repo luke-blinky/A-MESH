@@ -1,0 +1,2171 @@
+<?xml version="1.0"?>
+<robot name="hexapod_v1">
+
+  <!-- Materials -->
+  <material name="Steel">
+    <color rgba="0.627 0.627 0.627 1.0"/>
+  </material>
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.121481 0.083266 0.023384" rpy="0 0 0"/>
+      <mass value="1.096458"/>
+      <inertia ixx="3.467288e-03" ixy="2.040508e-06" ixz="-5.862115e-10"
+               iyy="2.875100e-03" iyz="1.704706e-07" izz="6.297576e-03"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.574582 -0.003541 0.174533"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/base_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.574582 -0.003541 0.174533"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/base_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_coxa_servo">
+    <inertial>
+      <origin xyz="-0.016049 0.013360 -0.127913" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.024355e-05" ixy="-2.244111e-06" ixz="-4.845671e-06"
+               iyy="4.824798e-05" iyz="-2.554177e-07" izz="7.751043e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_coxa_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_coxa_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_coxa_servo">
+    <inertial>
+      <origin xyz="-0.016049 0.013360 -0.127913" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.024355e-05" ixy="-2.244111e-06" ixz="-4.845671e-06"
+               iyy="4.824798e-05" iyz="-2.554177e-07" izz="7.751043e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_coxa_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_coxa_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_coxa_servo">
+    <inertial>
+      <origin xyz="-0.016049 0.013360 -0.127913" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.024355e-05" ixy="-2.244111e-06" ixz="-4.845671e-06"
+               iyy="4.824798e-05" iyz="-2.554177e-07" izz="7.751043e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_coxa_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_coxa_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_coxa_servo">
+    <inertial>
+      <origin xyz="-0.016049 0.013360 -0.127913" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.024355e-05" ixy="-2.244111e-06" ixz="-4.845671e-06"
+               iyy="4.824798e-05" iyz="-2.554177e-07" izz="7.751043e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_coxa_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_coxa_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_coxa_servo">
+    <inertial>
+      <origin xyz="-0.016049 0.013360 -0.127913" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.024355e-05" ixy="-2.244111e-06" ixz="-4.845671e-06"
+               iyy="4.824798e-05" iyz="-2.554177e-07" izz="7.751043e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_coxa_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_coxa_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_coxa_servo">
+    <inertial>
+      <origin xyz="-0.016049 0.013360 -0.127913" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.024355e-05" ixy="-2.244111e-06" ixz="-4.845671e-06"
+               iyy="4.824798e-05" iyz="-2.554177e-07" izz="7.751043e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_coxa_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_coxa_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lsc24_holder">
+    <inertial>
+      <origin xyz="-0.000066 0.000360 0.014668" rpy="0 0 0"/>
+      <mass value="0.454709"/>
+      <inertia ixx="7.784703e-04" ixy="-5.225852e-07" ixz="-5.607113e-07"
+               iyy="4.301494e-04" iyz="2.219925e-06" izz="1.088458e-03"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_holder.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_holder_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="bottom_body">
+    <inertial>
+      <origin xyz="0.005951 -0.001806 -0.109285" rpy="0 0 0"/>
+      <mass value="0.224839"/>
+      <inertia ixx="2.670071e-04" ixy="-5.176875e-08" ixz="8.561478e-09"
+               iyy="1.861137e-04" iyz="-2.845106e-07" izz="4.491443e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/bottom_body.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/bottom_body_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_coxa_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.120858 -0.053639 -0.050606" rpy="0.003785 -0.003541 0.959931"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_coxa_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.120858 -0.053639 -0.050606" rpy="0.003785 -0.003541 0.959931"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_coxa_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_coxa_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.047531 -0.123388 -0.050606" rpy="0.003785 -0.003541 0.174533"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_coxa_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.047531 -0.123388 -0.050606" rpy="0.003785 -0.003541 0.174533"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_coxa_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_coxa_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.053639 -0.120858 -0.050606" rpy="0.003785 -0.003541 -0.610865"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_coxa_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.053639 -0.120858 -0.050606" rpy="0.003785 -0.003541 -0.610865"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_coxa_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_coxa_horn">
+    <inertial>
+      <origin xyz="0.000000 -0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.120858 0.053639 -0.050606" rpy="0.003785 -0.003541 -2.181662"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_coxa_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.120858 0.053639 -0.050606" rpy="0.003785 -0.003541 -2.181662"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_coxa_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_coxa_horn">
+    <inertial>
+      <origin xyz="-0.000000 -0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.047531 0.123388 -0.050606" rpy="0.003785 -0.003541 -2.967060"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_coxa_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.047531 0.123388 -0.050606" rpy="0.003785 -0.003541 -2.967060"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_coxa_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_coxa_horn">
+    <inertial>
+      <origin xyz="-0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.053639 0.120858 -0.050606" rpy="0.003785 -0.003541 2.530727"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_coxa_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.053639 0.120858 -0.050606" rpy="0.003785 -0.003541 2.530727"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_coxa_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lsc24_cap">
+    <inertial>
+      <origin xyz="0.001982 -0.010316 0.045775" rpy="0 0 0"/>
+      <mass value="0.076753"/>
+      <inertia ixx="8.929785e-05" ixy="-6.550236e-07" ixz="2.451367e-09"
+               iyy="6.276039e-05" iyz="-5.782567e-09" izz="1.519906e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_cap.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_cap_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_coxa_link">
+    <inertial>
+      <origin xyz="0.062127 0.022204 0.119211" rpy="0 0 0"/>
+      <mass value="0.162845"/>
+      <inertia ixx="9.442241e-05" ixy="-7.031958e-06" ixz="-8.458174e-06"
+               iyy="5.976657e-05" iyz="-1.901179e-06" izz="1.446936e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_coxa_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_coxa_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_coxa_link">
+    <inertial>
+      <origin xyz="0.062127 0.022204 0.119211" rpy="0 0 0"/>
+      <mass value="0.162845"/>
+      <inertia ixx="9.442241e-05" ixy="-7.031958e-06" ixz="-8.458174e-06"
+               iyy="5.976657e-05" iyz="-1.901179e-06" izz="1.446936e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_coxa_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_coxa_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_coxa_link">
+    <inertial>
+      <origin xyz="0.062127 0.022204 0.119211" rpy="0 0 0"/>
+      <mass value="0.162845"/>
+      <inertia ixx="9.442241e-05" ixy="-7.031958e-06" ixz="-8.458174e-06"
+               iyy="5.976657e-05" iyz="-1.901179e-06" izz="1.446936e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_coxa_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_coxa_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_coxa_link">
+    <inertial>
+      <origin xyz="0.064687 0.067480 -0.035458" rpy="0 0 0"/>
+      <mass value="0.162843"/>
+      <inertia ixx="9.481265e-05" ixy="-7.272323e-06" ixz="-9.762996e-06"
+               iyy="5.984203e-05" iyz="-1.537380e-06" izz="1.442230e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_coxa_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_coxa_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_coxa_link">
+    <inertial>
+      <origin xyz="0.064687 0.067480 -0.035458" rpy="0 0 0"/>
+      <mass value="0.162843"/>
+      <inertia ixx="9.481265e-05" ixy="-7.272323e-06" ixz="-9.762996e-06"
+               iyy="5.984203e-05" iyz="-1.537380e-06" izz="1.442230e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_coxa_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_coxa_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_coxa_link">
+    <inertial>
+      <origin xyz="0.064687 0.067480 -0.035458" rpy="0 0 0"/>
+      <mass value="0.162843"/>
+      <inertia ixx="9.481265e-05" ixy="-7.272323e-06" ixz="-9.762996e-06"
+               iyy="5.984203e-05" iyz="-1.537380e-06" izz="1.442230e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_coxa_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_coxa_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_femur_servo">
+    <inertial>
+      <origin xyz="-0.100090 -0.035503 -0.004831" rpy="0 0 0"/>
+      <mass value="0.273924"/>
+      <inertia ixx="4.909083e-05" ixy="5.061431e-06" ixz="2.199362e-06"
+               iyy="7.747027e-05" iyz="-4.634694e-07" izz="4.944052e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_femur_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_femur_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_femur_servo">
+    <inertial>
+      <origin xyz="-0.100090 -0.035503 -0.004831" rpy="0 0 0"/>
+      <mass value="0.273924"/>
+      <inertia ixx="4.909083e-05" ixy="5.061431e-06" ixz="2.199362e-06"
+               iyy="7.747027e-05" iyz="-4.634694e-07" izz="4.944052e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_femur_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_femur_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_femur_servo">
+    <inertial>
+      <origin xyz="-0.100090 -0.035503 -0.004831" rpy="0 0 0"/>
+      <mass value="0.273924"/>
+      <inertia ixx="4.909083e-05" ixy="5.061431e-06" ixz="2.199362e-06"
+               iyy="7.747027e-05" iyz="-4.634694e-07" izz="4.944052e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_femur_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_femur_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_femur_servo">
+    <inertial>
+      <origin xyz="-0.100090 -0.035503 -0.004831" rpy="0 0 0"/>
+      <mass value="0.273924"/>
+      <inertia ixx="4.909083e-05" ixy="5.061431e-06" ixz="2.199362e-06"
+               iyy="7.747027e-05" iyz="-4.634694e-07" izz="4.944052e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_femur_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_femur_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_femur_servo">
+    <inertial>
+      <origin xyz="-0.100090 -0.035503 -0.004831" rpy="0 0 0"/>
+      <mass value="0.273924"/>
+      <inertia ixx="4.909083e-05" ixy="5.061431e-06" ixz="2.199362e-06"
+               iyy="7.747027e-05" iyz="-4.634694e-07" izz="4.944052e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_femur_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_femur_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_femur_servo">
+    <inertial>
+      <origin xyz="-0.100090 -0.035503 -0.004831" rpy="0 0 0"/>
+      <mass value="0.273924"/>
+      <inertia ixx="4.909083e-05" ixy="5.061431e-06" ixz="2.199362e-06"
+               iyy="7.747027e-05" iyz="-4.634694e-07" izz="4.944052e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_femur_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_femur_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_femur_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.030946 0.031475 -0.121953" rpy="3.136316 0.607414 -1.984542"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_femur_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.030946 0.031475 -0.121953" rpy="3.136316 0.607414 -1.984542"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_femur_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_femur_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.030946 0.031475 -0.121953" rpy="3.136316 0.607414 -1.984542"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_femur_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.030946 0.031475 -0.121953" rpy="3.136316 0.607414 -1.984542"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_femur_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_femur_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.030946 0.031475 -0.121953" rpy="3.136316 0.607414 -1.984542"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_femur_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.030946 0.031475 -0.121953" rpy="3.136316 0.607414 -1.984542"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_femur_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_femur_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.030881 0.031538 -0.121953" rpy="3.136316 0.607414 -1.982480"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_femur_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.030881 0.031538 -0.121953" rpy="3.136316 0.607414 -1.982480"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_femur_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_femur_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.030881 0.031538 -0.121953" rpy="3.136316 0.607414 -1.982480"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_femur_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.030881 0.031538 -0.121953" rpy="3.136316 0.607414 -1.982480"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_femur_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_femur_horn">
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.000313" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="0.000000e+00" ixz="0.000000e+00"
+               iyy="1.000000e-06" iyz="0.000000e+00" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.030881 0.031538 -0.121953" rpy="3.136316 0.607414 -1.982480"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_femur_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.030881 0.031538 -0.121953" rpy="3.136316 0.607414 -1.982480"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_femur_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_femur_link">
+    <inertial>
+      <origin xyz="0.097666 0.003320 0.063964" rpy="0 0 0"/>
+      <mass value="0.213398"/>
+      <inertia ixx="1.814405e-04" ixy="-4.807818e-05" ixz="-3.060437e-05"
+               iyy="2.163084e-04" iyz="4.479369e-05" izz="1.619058e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_femur_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_femur_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_femur_link">
+    <inertial>
+      <origin xyz="0.097666 0.003320 0.063964" rpy="0 0 0"/>
+      <mass value="0.213398"/>
+      <inertia ixx="1.814405e-04" ixy="-4.807818e-05" ixz="-3.060437e-05"
+               iyy="2.163084e-04" iyz="4.479369e-05" izz="1.619058e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_femur_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_femur_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_femur_link">
+    <inertial>
+      <origin xyz="0.097666 0.003320 0.063964" rpy="0 0 0"/>
+      <mass value="0.213398"/>
+      <inertia ixx="1.814405e-04" ixy="-4.807818e-05" ixz="-3.060437e-05"
+               iyy="2.163084e-04" iyz="4.479369e-05" izz="1.619058e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_femur_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_femur_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_femur_link">
+    <inertial>
+      <origin xyz="0.097666 0.003320 0.063964" rpy="0 0 0"/>
+      <mass value="0.213398"/>
+      <inertia ixx="1.814405e-04" ixy="-4.807818e-05" ixz="-3.060437e-05"
+               iyy="2.163084e-04" iyz="4.479369e-05" izz="1.619058e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_femur_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_femur_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_femur_link">
+    <inertial>
+      <origin xyz="0.097666 0.003320 0.063964" rpy="0 0 0"/>
+      <mass value="0.213398"/>
+      <inertia ixx="1.814405e-04" ixy="-4.807818e-05" ixz="-3.060437e-05"
+               iyy="2.163084e-04" iyz="4.479369e-05" izz="1.619058e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_femur_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_femur_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_femur_link">
+    <inertial>
+      <origin xyz="0.097666 0.003320 0.063964" rpy="0 0 0"/>
+      <mass value="0.213398"/>
+      <inertia ixx="1.814405e-04" ixy="-4.807818e-05" ixz="-3.060437e-05"
+               iyy="2.163084e-04" iyz="4.479369e-05" izz="1.619058e-04"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_femur_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_femur_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_tibia_horn">
+    <inertial>
+      <origin xyz="-0.027444 0.102872 0.042609" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="-1.704207e-12" ixz="-3.968052e-10"
+               iyy="1.000000e-06" iyz="4.990931e-10" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_tibia_horn">
+    <inertial>
+      <origin xyz="-0.027444 0.102872 0.042609" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="-1.704207e-12" ixz="-3.968052e-10"
+               iyy="1.000000e-06" iyz="4.990931e-10" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_tibia_horn">
+    <inertial>
+      <origin xyz="-0.027444 0.102872 0.042609" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="-1.704207e-12" ixz="-3.968052e-10"
+               iyy="1.000000e-06" iyz="4.990931e-10" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_tibia_horn">
+    <inertial>
+      <origin xyz="-0.027444 0.102872 0.042609" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="-1.704207e-12" ixz="-3.968052e-10"
+               iyy="1.000000e-06" iyz="4.990931e-10" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_tibia_horn">
+    <inertial>
+      <origin xyz="-0.027444 0.102872 0.042609" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="-1.704207e-12" ixz="-3.968052e-10"
+               iyy="1.000000e-06" iyz="4.990931e-10" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_tibia_horn">
+    <inertial>
+      <origin xyz="-0.027444 0.102872 0.042609" rpy="0 0 0"/>
+      <mass value="0.005100"/>
+      <inertia ixx="1.000000e-06" ixy="-1.704207e-12" ixz="-3.968052e-10"
+               iyy="1.000000e-06" iyz="4.990931e-10" izz="1.000000e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_horn.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_horn_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_tibia_servo">
+    <inertial>
+      <origin xyz="-0.008722 -0.003459 -0.026467" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.335104e-05" ixy="-9.911359e-06" ixz="2.092923e-06"
+               iyy="7.441644e-05" iyz="8.299075e-07" izz="4.823476e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.014771 0.101829 -0.033421" rpy="1.576073 -0.607414 3.076912"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.014771 0.101829 -0.033421" rpy="1.576073 -0.607414 3.076912"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_tibia_servo">
+    <inertial>
+      <origin xyz="-0.008722 -0.003459 -0.026467" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.335104e-05" ixy="-9.911359e-06" ixz="2.092923e-06"
+               iyy="7.441644e-05" iyz="8.299075e-07" izz="4.823476e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.014771 0.101829 -0.033421" rpy="1.576073 -0.607414 3.076912"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.014771 0.101829 -0.033421" rpy="1.576073 -0.607414 3.076912"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_tibia_servo">
+    <inertial>
+      <origin xyz="-0.008722 -0.003459 -0.026467" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.335104e-05" ixy="-9.911359e-06" ixz="2.092923e-06"
+               iyy="7.441644e-05" iyz="8.299075e-07" izz="4.823476e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.014771 0.101829 -0.033421" rpy="1.576073 -0.607414 3.076912"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.014771 0.101829 -0.033421" rpy="1.576073 -0.607414 3.076912"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_tibia_servo">
+    <inertial>
+      <origin xyz="0.008911 -0.002939 -0.026467" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.225839e-05" ixy="8.603718e-06" ixz="-2.138185e-06"
+               iyy="7.550910e-05" iyz="7.051507e-07" izz="4.823476e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.053959 -0.087612 -0.033421" rpy="1.576073 -0.607414 -0.760749"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.053959 -0.087612 -0.033421" rpy="1.576073 -0.607414 -0.760749"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_tibia_servo">
+    <inertial>
+      <origin xyz="0.008911 -0.002939 -0.026467" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.225839e-05" ixy="8.603718e-06" ixz="-2.138185e-06"
+               iyy="7.550910e-05" iyz="7.051507e-07" izz="4.823476e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.053959 -0.087612 -0.033421" rpy="1.576073 -0.607414 -0.760749"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.053959 -0.087612 -0.033421" rpy="1.576073 -0.607414 -0.760749"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_tibia_servo">
+    <inertial>
+      <origin xyz="0.008911 -0.002939 -0.026467" rpy="0 0 0"/>
+      <mass value="0.273925"/>
+      <inertia ixx="5.225839e-05" ixy="8.603718e-06" ixz="-2.138185e-06"
+               iyy="7.550910e-05" iyz="7.051507e-07" izz="4.823476e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.053959 -0.087612 -0.033421" rpy="1.576073 -0.607414 -0.760749"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_servo.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.053959 -0.087612 -0.033421" rpy="1.576073 -0.607414 -0.760749"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_servo_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_tibia_link">
+    <inertial>
+      <origin xyz="0.036822 -0.094218 -0.017075" rpy="0 0 0"/>
+      <mass value="0.136955"/>
+      <inertia ixx="2.501704e-04" ixy="-2.350740e-06" ixz="-1.717406e-05"
+               iyy="2.321095e-04" iyz="-3.788564e-05" izz="2.316689e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_tibia_link">
+    <inertial>
+      <origin xyz="0.036822 -0.094218 -0.017075" rpy="0 0 0"/>
+      <mass value="0.136955"/>
+      <inertia ixx="2.501704e-04" ixy="-2.350740e-06" ixz="-1.717406e-05"
+               iyy="2.321095e-04" iyz="-3.788564e-05" izz="2.316689e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_tibia_link">
+    <inertial>
+      <origin xyz="0.036822 -0.094218 -0.017075" rpy="0 0 0"/>
+      <mass value="0.136955"/>
+      <inertia ixx="2.501704e-04" ixy="-2.350740e-06" ixz="-1.717406e-05"
+               iyy="2.321095e-04" iyz="-3.788564e-05" izz="2.316689e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_tibia_link">
+    <inertial>
+      <origin xyz="0.036666 -0.076631 -0.018132" rpy="0 0 0"/>
+      <mass value="0.136953"/>
+      <inertia ixx="2.501188e-04" ixy="5.019036e-07" ixz="-1.778970e-05"
+               iyy="2.381369e-04" iyz="1.163158e-05" izz="1.719048e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_tibia_link">
+    <inertial>
+      <origin xyz="0.036666 -0.076631 -0.018132" rpy="0 0 0"/>
+      <mass value="0.136953"/>
+      <inertia ixx="2.501188e-04" ixy="5.019036e-07" ixz="-1.778970e-05"
+               iyy="2.381369e-04" iyz="1.163158e-05" izz="1.719048e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_tibia_link">
+    <inertial>
+      <origin xyz="0.036666 -0.076631 -0.018132" rpy="0 0 0"/>
+      <mass value="0.136953"/>
+      <inertia ixx="2.501188e-04" ixy="5.019036e-07" ixz="-1.778970e-05"
+               iyy="2.381369e-04" iyz="1.163158e-05" izz="1.719048e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_link.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_link_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Shield_3">
+    <inertial>
+      <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+      <mass value="0.120791"/>
+      <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+               iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_3.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_3_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lb_tibia_tip">
+    <inertial>
+      <origin xyz="0.017488 -0.087808 0.032019" rpy="0 0 0"/>
+      <mass value="0.053114"/>
+      <inertia ixx="9.512681e-06" ixy="2.959670e-07" ixz="-5.238788e-07"
+               iyy="7.732766e-06" iyz="3.166414e-06" izz="3.953775e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_tip.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lb_leg/lb_tibia_tip_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Shield_2">
+    <inertial>
+      <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+      <mass value="0.120791"/>
+      <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+               iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_2.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_2_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lm_tibia_tip">
+    <inertial>
+      <origin xyz="0.017488 -0.087808 0.032019" rpy="0 0 0"/>
+      <mass value="0.053114"/>
+      <inertia ixx="9.512681e-06" ixy="2.959670e-07" ixz="-5.238788e-07"
+               iyy="7.732766e-06" iyz="3.166414e-06" izz="3.953775e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_tip.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lm_leg/lm_tibia_tip_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Shield_1">
+    <inertial>
+      <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+      <mass value="0.120791"/>
+      <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+               iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_1.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_1_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="lf_tibia_tip">
+    <inertial>
+      <origin xyz="0.017488 -0.087808 0.032019" rpy="0 0 0"/>
+      <mass value="0.053114"/>
+      <inertia ixx="9.512681e-06" ixy="2.959670e-07" ixz="-5.238788e-07"
+               iyy="7.732766e-06" iyz="3.166414e-06" izz="3.953775e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_tip.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/lf_leg/lf_tibia_tip_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Shield_4">
+    <inertial>
+      <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+      <mass value="0.120791"/>
+      <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+               iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_4.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_4_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rf_tibia_tip">
+    <inertial>
+      <origin xyz="0.017488 -0.087808 0.032019" rpy="0 0 0"/>
+      <mass value="0.053114"/>
+      <inertia ixx="9.512681e-06" ixy="2.959670e-07" ixz="-5.238788e-07"
+               iyy="7.732766e-06" iyz="3.166414e-06" izz="3.953775e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_tip.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rf_leg/rf_tibia_tip_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Shield_5">
+    <inertial>
+      <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+      <mass value="0.120791"/>
+      <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+               iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_5.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_5_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rm_tibia_tip">
+    <inertial>
+      <origin xyz="0.017488 -0.087808 0.032019" rpy="0 0 0"/>
+      <mass value="0.053114"/>
+      <inertia ixx="9.512681e-06" ixy="2.959670e-07" ixz="-5.238788e-07"
+               iyy="7.732766e-06" iyz="3.166414e-06" izz="3.953775e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_tip.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rm_leg/rm_tibia_tip_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Shield_6">
+    <inertial>
+      <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+      <mass value="0.120791"/>
+      <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+               iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_6.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_6_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rb_tibia_tip">
+    <inertial>
+      <origin xyz="0.017488 -0.087808 0.032019" rpy="0 0 0"/>
+      <mass value="0.053114"/>
+      <inertia ixx="9.512681e-06" ixy="2.959670e-07" ixz="-5.238788e-07"
+               iyy="7.732766e-06" iyz="3.166414e-06" izz="3.953775e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_tip.dae" scale="1 1 1"/>
+      </geometry>
+      <material name="Steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="package://hexapod_v1_description/meshes/rb_leg/rb_tibia_tip_collision.stl" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="lb_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="lb_coxa_servo"/>
+    <origin xyz="0.178977 -0.048150 0.008956" rpy="1.574582 -0.003541 0.959931"/>
+  </joint>
+
+  <joint name="lm_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="lm_coxa_servo"/>
+    <origin xyz="0.086600 -0.034317 0.008956" rpy="1.574582 -0.003541 0.174533"/>
+  </joint>
+
+  <joint name="lf_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="lf_coxa_servo"/>
+    <origin xyz="0.004302 0.051776 0.008956" rpy="1.574582 -0.003541 -0.610865"/>
+  </joint>
+
+  <joint name="rf_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="rf_coxa_servo"/>
+    <origin xyz="0.063967 0.226290 0.008956" rpy="1.574582 -0.003541 -2.181662"/>
+  </joint>
+
+  <joint name="rm_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="rm_coxa_servo"/>
+    <origin xyz="0.156321 0.212433 0.008956" rpy="1.574582 -0.003541 -2.967060"/>
+  </joint>
+
+  <joint name="rb_leg_servo" type="fixed">
+    <parent link="base_link"/>
+    <child link="rb_coxa_servo"/>
+    <origin xyz="0.238597 0.126364 0.008956" rpy="1.574582 -0.003541 2.530727"/>
+  </joint>
+
+  <joint name="lsc24_body" type="fixed">
+    <parent link="base_link"/>
+    <child link="lsc24_holder"/>
+    <origin xyz="0.121323 0.089210 0.031411" rpy="0.000000 0.000000 0.000000"/>
+  </joint>
+
+  <joint name="bottom_body" type="fixed">
+    <parent link="base_link"/>
+    <child link="bottom_body"/>
+    <origin xyz="0.127245 0.087461 0.114654" rpy="0.000000 0.000000 -3.141593"/>
+  </joint>
+
+  <joint name="lb_body_coxa_revolute" type="revolute">
+    <parent link="lb_coxa_servo"/>
+    <child link="lb_coxa_horn"/>
+    <origin xyz="-0.025201 0.039854 -0.129611" rpy="-1.577396 -0.959934 0.001865"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="0.785398" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lm_body_coxa_revolute" type="revolute">
+    <parent link="lm_coxa_servo"/>
+    <child link="lm_coxa_horn"/>
+    <origin xyz="-0.025201 0.039854 -0.129611" rpy="-1.574640 -0.174545 -0.002874"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="0.785398" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lf_body_coxa_revolute" type="revolute">
+    <parent link="lf_coxa_servo"/>
+    <child link="lf_coxa_horn"/>
+    <origin xyz="-0.025201 0.039854 -0.129611" rpy="-1.575417 0.610847 -0.006192"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="0.785398" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rf_body_coxa_revolute" type="revolute">
+    <parent link="rf_coxa_servo"/>
+    <child link="rf_coxa_horn"/>
+    <origin xyz="-0.025201 0.039854 -0.129611" rpy="1.577396 0.959934 -3.139728"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="0.785398" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rm_body_coxa_revolute" type="revolute">
+    <parent link="rm_coxa_servo"/>
+    <child link="rm_coxa_horn"/>
+    <origin xyz="-0.025201 0.039854 -0.129611" rpy="1.574640 0.174545 3.138719"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="0.785398" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rb_body_coxa_revolute" type="revolute">
+    <parent link="rb_coxa_servo"/>
+    <child link="rb_coxa_horn"/>
+    <origin xyz="-0.025201 0.039854 -0.129611" rpy="1.575417 -0.610847 3.135401"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="0.785398" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lsc24_cap" type="fixed">
+    <parent link="lsc24_holder"/>
+    <child link="lsc24_cap"/>
+    <origin xyz="0.000000 0.000000 0.010257" rpy="0.000000 0.000000 0.000000"/>
+  </joint>
+
+  <joint name="lb_body_coxa_horn" type="fixed">
+    <parent link="lb_coxa_horn"/>
+    <child link="lb_coxa_link"/>
+    <origin xyz="0.109148 -0.041590 -0.051532" rpy="1.567011 0.003541 -2.181662"/>
+  </joint>
+
+  <joint name="lm_body_coxa_horn" type="fixed">
+    <parent link="lm_coxa_horn"/>
+    <child link="lm_coxa_link"/>
+    <origin xyz="0.047770 -0.106588 -0.051532" rpy="1.567011 0.003541 -2.967060"/>
+  </joint>
+
+  <joint name="lf_body_coxa_horn" type="fixed">
+    <parent link="lf_coxa_horn"/>
+    <child link="lf_coxa_link"/>
+    <origin xyz="-0.041590 -0.109148 -0.051532" rpy="1.567011 0.003541 2.530727"/>
+  </joint>
+
+  <joint name="rf_body_coxa_horn" type="fixed">
+    <parent link="rf_coxa_horn"/>
+    <child link="rf_coxa_link"/>
+    <origin xyz="0.016545 -0.049346 -0.096442" rpy="1.564274 -0.001507 0.959931"/>
+  </joint>
+
+  <joint name="rm_body_coxa_horn" type="fixed">
+    <parent link="rm_coxa_horn"/>
+    <child link="rm_coxa_link"/>
+    <origin xyz="-0.023193 -0.046592 -0.096442" rpy="1.564274 -0.001507 0.174533"/>
+  </joint>
+
+  <joint name="rb_body_coxa_horn" type="fixed">
+    <parent link="rb_coxa_horn"/>
+    <child link="rb_coxa_link"/>
+    <origin xyz="-0.049346 -0.016545 -0.096442" rpy="1.564274 -0.001507 -0.610865"/>
+  </joint>
+
+  <joint name="lb_coxa_femur_servo" type="fixed">
+    <parent link="lb_coxa_link"/>
+    <child link="lb_femur_servo"/>
+    <origin xyz="0.055007 0.026783 0.023301" rpy="-3.116324 1.570735 -1.545175"/>
+  </joint>
+
+  <joint name="lm_coxa_femur_servo" type="fixed">
+    <parent link="lm_coxa_link"/>
+    <child link="lm_femur_servo"/>
+    <origin xyz="0.055007 0.026783 0.023301" rpy="-3.116324 1.570735 -1.545175"/>
+  </joint>
+
+  <joint name="lf_coxa_femur_servo" type="fixed">
+    <parent link="lf_coxa_link"/>
+    <child link="lf_femur_servo"/>
+    <origin xyz="0.055007 0.026783 0.023301" rpy="-3.116324 1.570735 -1.545175"/>
+  </joint>
+
+  <joint name="rf_coxa_femur_servo" type="fixed">
+    <parent link="rf_coxa_link"/>
+    <child link="rf_femur_servo"/>
+    <origin xyz="0.127533 0.070813 0.070684" rpy="0.571648 -1.558059 -2.142803"/>
+  </joint>
+
+  <joint name="rm_coxa_femur_servo" type="fixed">
+    <parent link="rm_coxa_link"/>
+    <child link="rm_femur_servo"/>
+    <origin xyz="0.127533 0.070813 0.070684" rpy="0.571648 -1.558059 -2.142803"/>
+  </joint>
+
+  <joint name="rb_coxa_femur_servo" type="fixed">
+    <parent link="rb_coxa_link"/>
+    <child link="rb_femur_servo"/>
+    <origin xyz="0.127533 0.070813 0.070684" rpy="0.571648 -1.558059 -2.142803"/>
+  </joint>
+
+  <joint name="lb_coxa_femur_revolute" type="revolute">
+    <parent link="lb_femur_servo"/>
+    <child link="lb_femur_horn"/>
+    <origin xyz="-0.126136 -0.031030 -0.014328" rpy="-1.575129 0.002487 1.399698"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lm_coxa_femur_revolute" type="revolute">
+    <parent link="lm_femur_servo"/>
+    <child link="lm_femur_horn"/>
+    <origin xyz="-0.126136 -0.031030 -0.014328" rpy="-1.575129 0.002487 1.399698"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lf_coxa_femur_revolute" type="revolute">
+    <parent link="lf_femur_servo"/>
+    <child link="lf_femur_horn"/>
+    <origin xyz="-0.126136 -0.031030 -0.014328" rpy="-1.575129 0.002487 1.399698"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rf_coxa_femur_revolute" type="revolute">
+    <parent link="rf_femur_servo"/>
+    <child link="rf_femur_horn"/>
+    <origin xyz="-0.126136 -0.031030 -0.014328" rpy="-1.575129 0.000425 1.399707"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-1.658063" upper="1.483530" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rm_coxa_femur_revolute" type="revolute">
+    <parent link="rm_femur_servo"/>
+    <child link="rm_femur_horn"/>
+    <origin xyz="-0.126136 -0.031030 -0.014328" rpy="-1.575129 0.000425 1.399707"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-1.658063" upper="1.483530" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rb_coxa_femur_revolute" type="revolute">
+    <parent link="rb_femur_servo"/>
+    <child link="rb_femur_horn"/>
+    <origin xyz="-0.126136 -0.031030 -0.014328" rpy="-1.575129 0.000425 1.399707"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-1.658063" upper="1.483530" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lb_coxa_femur_horn" type="fixed">
+    <parent link="lb_femur_horn"/>
+    <child link="lb_femur_link"/>
+    <origin xyz="0.032516 0.021620 -0.111995" rpy="1.563205 -0.963363 -1.984542"/>
+  </joint>
+
+  <joint name="lm_coxa_femur_horn" type="fixed">
+    <parent link="lm_femur_horn"/>
+    <child link="lm_femur_link"/>
+    <origin xyz="0.032516 0.021620 -0.111995" rpy="1.563205 -0.963363 -1.984542"/>
+  </joint>
+
+  <joint name="lf_coxa_femur_horn" type="fixed">
+    <parent link="lf_femur_horn"/>
+    <child link="lf_femur_link"/>
+    <origin xyz="0.032516 0.021620 -0.111995" rpy="1.563205 -0.963363 -1.984542"/>
+  </joint>
+
+  <joint name="rf_coxa_femur_horn" type="fixed">
+    <parent link="rf_femur_horn"/>
+    <child link="rf_femur_link"/>
+    <origin xyz="-0.032472 -0.021687 -0.111995" rpy="1.563205 -0.963363 1.159113"/>
+  </joint>
+
+  <joint name="rm_coxa_femur_horn" type="fixed">
+    <parent link="rm_femur_horn"/>
+    <child link="rm_femur_link"/>
+    <origin xyz="-0.032472 -0.021687 -0.111995" rpy="1.563205 -0.963363 1.159113"/>
+  </joint>
+
+  <joint name="rb_coxa_femur_horn" type="fixed">
+    <parent link="rb_femur_horn"/>
+    <child link="rb_femur_link"/>
+    <origin xyz="-0.032472 -0.021687 -0.111995" rpy="1.563205 -0.963363 1.159113"/>
+  </joint>
+
+  <joint name="lb_femur_tibia_horn" type="fixed">
+    <parent link="lb_femur_link"/>
+    <child link="lb_tibia_horn"/>
+    <origin xyz="0.082474 0.001384 0.005179" rpy="1.570775 -0.006219 2.181689"/>
+  </joint>
+
+  <joint name="lm_femur_tibia_horn" type="fixed">
+    <parent link="lm_femur_link"/>
+    <child link="lm_tibia_horn"/>
+    <origin xyz="0.082474 0.001384 0.005179" rpy="1.570775 -0.006219 2.181689"/>
+  </joint>
+
+  <joint name="lf_femur_tibia_horn" type="fixed">
+    <parent link="lf_femur_link"/>
+    <child link="lf_tibia_horn"/>
+    <origin xyz="0.082474 0.001384 0.005179" rpy="1.570775 -0.006219 2.181689"/>
+  </joint>
+
+  <joint name="rf_femur_tibia_horn" type="fixed">
+    <parent link="rf_femur_link"/>
+    <child link="rf_tibia_horn"/>
+    <origin xyz="0.039324 0.062472 0.135699" rpy="-0.671294 -1.560828 -1.858542"/>
+  </joint>
+
+  <joint name="rm_femur_tibia_horn" type="fixed">
+    <parent link="rm_femur_link"/>
+    <child link="rm_tibia_horn"/>
+    <origin xyz="0.039324 0.062472 0.135699" rpy="-0.671294 -1.560828 -1.858542"/>
+  </joint>
+
+  <joint name="rb_femur_tibia_horn" type="fixed">
+    <parent link="rb_femur_link"/>
+    <child link="rb_tibia_horn"/>
+    <origin xyz="0.039324 0.062472 0.135699" rpy="-0.671294 -1.560828 -1.858542"/>
+  </joint>
+
+  <joint name="lb_femur_tibia_revolute" type="revolute">
+    <parent link="lb_tibia_horn"/>
+    <child link="lb_tibia_servo"/>
+    <origin xyz="-0.027445 0.102874 0.042922" rpy="0.001412 -0.005353 -1.157047"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-2.530727" upper="0.610865" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lm_femur_tibia_revolute" type="revolute">
+    <parent link="lm_tibia_horn"/>
+    <child link="lm_tibia_servo"/>
+    <origin xyz="-0.027445 0.102874 0.042922" rpy="0.001412 -0.005353 -1.157047"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-2.530727" upper="0.610865" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lf_femur_tibia_revolute" type="revolute">
+    <parent link="lf_tibia_horn"/>
+    <child link="lf_tibia_servo"/>
+    <origin xyz="-0.027445 0.102874 0.042922" rpy="0.001412 -0.005353 -1.157047"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-2.530727" upper="0.610865" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rf_femur_tibia_revolute" type="revolute">
+    <parent link="rf_tibia_horn"/>
+    <child link="rf_tibia_servo"/>
+    <origin xyz="-0.027445 0.102874 0.042922" rpy="-0.005350 -0.001423 0.411695"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="2.356194" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rm_femur_tibia_revolute" type="revolute">
+    <parent link="rm_tibia_horn"/>
+    <child link="rm_tibia_servo"/>
+    <origin xyz="-0.027445 0.102874 0.042922" rpy="-0.005350 -0.001423 0.411695"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="2.356194" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="rb_femur_tibia_revolute" type="revolute">
+    <parent link="rb_tibia_horn"/>
+    <child link="rb_tibia_servo"/>
+    <origin xyz="-0.027445 0.102874 0.042922" rpy="-0.005350 -0.001423 0.411695"/>
+    <axis xyz="0.000000 0.000000 1.000000"/>
+    <limit lower="-0.785398" upper="2.356194" effort="100.0" velocity="1.00"/>
+  </joint>
+
+  <joint name="lb_femur_tibia_servo" type="fixed">
+    <parent link="lb_tibia_servo"/>
+    <child link="lb_tibia_link"/>
+    <origin xyz="-0.021606 0.072097 0.012743" rpy="-0.047797 1.479982 -0.108313"/>
+  </joint>
+
+  <joint name="lm_femur_tibia_servo" type="fixed">
+    <parent link="lm_tibia_servo"/>
+    <child link="lm_tibia_link"/>
+    <origin xyz="-0.021606 0.072097 0.012743" rpy="-0.047797 1.479982 -0.108313"/>
+  </joint>
+
+  <joint name="lf_femur_tibia_servo" type="fixed">
+    <parent link="lf_tibia_servo"/>
+    <child link="lf_tibia_link"/>
+    <origin xyz="-0.021606 0.072097 0.012743" rpy="-0.047797 1.479982 -0.108313"/>
+  </joint>
+
+  <joint name="rf_femur_tibia_servo" type="fixed">
+    <parent link="rf_tibia_servo"/>
+    <child link="rf_tibia_link"/>
+    <origin xyz="0.027428 -0.095543 0.012897" rpy="-0.027808 1.480160 3.113881"/>
+  </joint>
+
+  <joint name="rm_femur_tibia_servo" type="fixed">
+    <parent link="rm_tibia_servo"/>
+    <child link="rm_tibia_link"/>
+    <origin xyz="0.027428 -0.095543 0.012897" rpy="-0.027808 1.480160 3.113881"/>
+  </joint>
+
+  <joint name="rb_femur_tibia_servo" type="fixed">
+    <parent link="rb_tibia_servo"/>
+    <child link="rb_tibia_link"/>
+    <origin xyz="0.027428 -0.095543 0.012897" rpy="-0.027808 1.480160 3.113881"/>
+  </joint>
+
+  <joint name="Shield_3" type="fixed">
+    <parent link="lb_tibia_link"/>
+    <child link="Shield_3"/>
+    <origin xyz="0.045732 -0.127231 0.022722" rpy="0.092293 -0.258258 1.551117"/>
+  </joint>
+
+  <joint name="lb_tibia_tip" type="fixed">
+    <parent link="lb_tibia_link"/>
+    <child link="lb_tibia_tip"/>
+    <origin xyz="0.011300 0.004500 -0.145000" rpy="0.000000 0.000000 0.000000"/>
+  </joint>
+
+  <joint name="Shield_2" type="fixed">
+    <parent link="lm_tibia_link"/>
+    <child link="Shield_2"/>
+    <origin xyz="0.045732 -0.127231 0.022722" rpy="0.092293 -0.258258 1.551117"/>
+  </joint>
+
+  <joint name="lm_tibia_tip" type="fixed">
+    <parent link="lm_tibia_link"/>
+    <child link="lm_tibia_tip"/>
+    <origin xyz="0.011300 0.004500 -0.145000" rpy="0.000000 0.000000 0.000000"/>
+  </joint>
+
+  <joint name="Shield_1" type="fixed">
+    <parent link="lf_tibia_link"/>
+    <child link="Shield_1"/>
+    <origin xyz="0.045732 -0.127231 0.022722" rpy="0.092293 -0.258258 1.551117"/>
+  </joint>
+
+  <joint name="lf_tibia_tip" type="fixed">
+    <parent link="lf_tibia_link"/>
+    <child link="lf_tibia_tip"/>
+    <origin xyz="0.011300 0.004500 -0.145000" rpy="0.000000 0.000000 0.000000"/>
+  </joint>
+
+  <joint name="Shield_4" type="fixed">
+    <parent link="rf_tibia_link"/>
+    <child link="Shield_4"/>
+    <origin xyz="0.036378 -0.038953 0.018202" rpy="-0.101545 -0.378307 -1.532153"/>
+  </joint>
+
+  <joint name="rf_tibia_tip" type="fixed">
+    <parent link="rf_tibia_link"/>
+    <child link="rf_tibia_tip"/>
+    <origin xyz="0.040998 -0.190344 -0.135855" rpy="0.123005 -0.182426 3.127709"/>
+  </joint>
+
+  <joint name="Shield_5" type="fixed">
+    <parent link="rm_tibia_link"/>
+    <child link="Shield_5"/>
+    <origin xyz="0.036378 -0.038953 0.018202" rpy="-0.101545 -0.378307 -1.532153"/>
+  </joint>
+
+  <joint name="rm_tibia_tip" type="fixed">
+    <parent link="rm_tibia_link"/>
+    <child link="rm_tibia_tip"/>
+    <origin xyz="0.040998 -0.190344 -0.135855" rpy="0.123005 -0.182426 3.127709"/>
+  </joint>
+
+  <joint name="Shield_6" type="fixed">
+    <parent link="rb_tibia_link"/>
+    <child link="Shield_6"/>
+    <origin xyz="0.036378 -0.038953 0.018202" rpy="-0.101545 -0.378307 -1.532153"/>
+  </joint>
+
+  <joint name="rb_tibia_tip" type="fixed">
+    <parent link="rb_tibia_link"/>
+    <child link="rb_tibia_tip"/>
+    <origin xyz="0.040998 -0.190344 -0.135855" rpy="0.123005 -0.182426 3.127709"/>
+  </joint>
+
+  <!-- ROS 2 control: generated generic system -->
+  <ros2_control name="hexapod_v1_system" type="system">
+    <hardware>
+      <plugin>mock_components/GenericSystem</plugin>
+      <param name="cmd_topic">sim/hexapod_v1_system/cmd</param>
+      <param name="state_topic">sim/hexapod_v1_system/state</param>
+    </hardware>
+
+    <joint name="lb_body_coxa_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lb_coxa_femur_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lb_femur_tibia_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lf_body_coxa_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lf_coxa_femur_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lf_femur_tibia_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lm_body_coxa_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lm_coxa_femur_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="lm_femur_tibia_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rb_body_coxa_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rb_coxa_femur_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rb_femur_tibia_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rf_body_coxa_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rf_coxa_femur_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rf_femur_tibia_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rm_body_coxa_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rm_coxa_femur_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="rm_femur_tibia_revolute">
+      <command_interface name="position"/>
+      <command_interface name="velocity"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+  </ros2_control>
+
+</robot>

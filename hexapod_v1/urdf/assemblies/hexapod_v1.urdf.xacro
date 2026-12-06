@@ -1,0 +1,248 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="hexapod_v1_macro">
+
+  <xacro:macro name="hexapod_v1" params="prefix">
+
+    <!-- Links -->
+    <link name="${prefix}base_link">
+      <inertial>
+        <origin xyz="0.121481 0.083266 0.023384" rpy="0 0 0"/>
+        <mass value="1.096458"/>
+        <inertia ixx="3.467288e-03" ixy="2.040508e-06" ixz="-5.862115e-10"
+                 iyy="2.875100e-03" iyz="1.704706e-07" izz="6.297576e-03"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="1.574582 -0.003541 0.174533"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/base_link.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="1.574582 -0.003541 0.174533"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/base_link_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}Shield_2">
+      <inertial>
+        <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+        <mass value="0.120791"/>
+        <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+                 iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_2.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_2_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}Shield_1">
+      <inertial>
+        <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+        <mass value="0.120791"/>
+        <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+                 iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_1.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_1_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}Shield_3">
+      <inertial>
+        <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+        <mass value="0.120791"/>
+        <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+                 iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_3.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_3_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}Shield_4">
+      <inertial>
+        <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+        <mass value="0.120791"/>
+        <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+                 iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_4.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_4_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}Shield_5">
+      <inertial>
+        <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+        <mass value="0.120791"/>
+        <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+                 iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_5.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_5_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}Shield_6">
+      <inertial>
+        <origin xyz="0.010678 0.004496 -0.043684" rpy="0 0 0"/>
+        <mass value="0.120791"/>
+        <inertia ixx="1.355776e-04" ixy="-5.344492e-09" ixz="-3.637036e-05"
+                 iyy="1.269536e-04" iyz="-2.002372e-08" izz="3.724775e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_6.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/Shield_6_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}lsc24_holder">
+      <inertial>
+        <origin xyz="-0.000066 0.000360 0.014668" rpy="0 0 0"/>
+        <mass value="0.454709"/>
+        <inertia ixx="7.784703e-04" ixy="-5.225852e-07" ixz="-5.607113e-07"
+                 iyy="4.301494e-04" iyz="2.219925e-06" izz="1.088458e-03"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_holder.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_holder_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}bottom_body">
+      <inertial>
+        <origin xyz="0.005951 -0.001806 -0.109285" rpy="0 0 0"/>
+        <mass value="0.224839"/>
+        <inertia ixx="2.670071e-04" ixy="-5.176875e-08" ixz="8.561478e-09"
+                 iyy="1.861137e-04" iyz="-2.845106e-07" izz="4.491443e-04"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/bottom_body.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/bottom_body_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}lsc24_cap">
+      <inertial>
+        <origin xyz="0.001982 -0.010316 0.045775" rpy="0 0 0"/>
+        <mass value="0.076753"/>
+        <inertia ixx="8.929785e-05" ixy="-6.550236e-07" ixz="2.451367e-09"
+                 iyy="6.276039e-05" iyz="-5.782567e-09" izz="1.519906e-04"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_cap.dae" scale="1 1 1"/>
+        </geometry>
+        <material name="Steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+        <geometry>
+          <mesh filename="package://hexapod_v1_description/meshes/hexapod_v1/lsc24_cap_collision.stl" scale="0.01 0.01 0.01"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <!-- Joints (internal to assembly) -->
+    <joint name="${prefix}lsc24_body" type="fixed">
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}lsc24_holder"/>
+      <origin xyz="0.121323 0.089210 0.031411" rpy="0.000000 0.000000 0.000000"/>
+    </joint>
+
+    <joint name="${prefix}bottom_body" type="fixed">
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}bottom_body"/>
+      <origin xyz="0.127245 0.087461 0.114654" rpy="0.000000 0.000000 -3.141593"/>
+    </joint>
+
+    <joint name="${prefix}lsc24_cap" type="fixed">
+      <parent link="${prefix}lsc24_holder"/>
+      <child link="${prefix}lsc24_cap"/>
+      <origin xyz="0.000000 0.000000 0.010257" rpy="0.000000 0.000000 0.000000"/>
+    </joint>
+
+  </xacro:macro>
+
+</robot>
